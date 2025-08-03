@@ -1,0 +1,6 @@
+Titolo: Libro di Prova
+Autore: Nicola Rischia
+ISBN: 1
+Genere: Avventura
+Quantità: 1
+-------------------------
